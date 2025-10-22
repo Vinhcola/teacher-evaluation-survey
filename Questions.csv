@@ -1,0 +1,19 @@
+question_id,group_id,question_text,type,options
+q1,group1,Does the student respond to their name?,Yes/No,
+q2,group1,How often does the student initiate conversation?,Multiple Choice,"Daily,Weekly,Rarely,Never"
+q3,group1,Additional communication comments,Free Text,
+q4,group2,Does the student make eye contact during interactions?,Yes/No,
+q5,group2,How well does the student play with peers?,Multiple Choice,"Very Well,Well"
+q6,group2,Social interaction observations,Free Text,
+q7,group3,Can the student focus on a task for 5+ minutes?,Yes/No,
+q8,group3,How often does the student get distracted?,Multiple Choice,Never
+q9,group3,Attention span comments,Free Text,
+q10,group4,Does the student follow classroom rules?,Yes/No,
+q11,group4,How often does the student have behavioral outbursts?,Multiple Choice,Never
+q12,group4,Behavioral observations,Free Text,
+q13,group5,Does the student express emotions appropriately?,Yes/No,
+q14,group5,How does the student handle frustration?,Multiple Choice,Very Well
+q15,group5,Emotional regulation comments,Free Text,
+q16,group6,Does the student complete assigned tasks?,Yes/No,
+q17,group6,How quickly does the student learn new concepts?,Multiple Choice,Very Fast
+q18,group6,Learning progress notes,Free Text,
